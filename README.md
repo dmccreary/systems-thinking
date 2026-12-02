@@ -3,6 +3,7 @@
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](docs/license.md)
 [![MkDocs](https://img.shields.io/badge/powered_by-MkDocs-blue)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/theme-Material_for_MkDocs-blue)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/hosted_on-GitHub_Pages-blue)](https://pages.github.com/)
 
 
@@ -42,12 +43,14 @@ A comprehensive set of resources for teaching systems thinking to a wide variety
 
 3. Install dependencies:
    ```bash
-   pip3 install mkdocs mkdocs-material
+   pip3 install mkdocs mkdocs-material   # the established builder
+   pip3 install zensical                 # the new one
    ```
 
 4. Start the development server:
    ```bash
    mkdocs serve
+   # or: zensical serve
    ```
 
 5. Open your browser to http://localhost:8000
@@ -56,6 +59,7 @@ A comprehensive set of resources for teaching systems thinking to a wide variety
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 ### Generate E-book
@@ -89,6 +93,7 @@ This project builds upon the work of many open source projects and communities:
 - **[p5.js](https://p5js.org/)** - Creative coding library developed by the Processing Foundation and NYU's Interactive Telecommunications Program
 - **[MkDocs](https://www.mkdocs.org/)** - Fast, simple static site generator
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful documentation theme
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis.js](https://visjs.org/)** - Dynamic visualization library for networks and graphs
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for open source projects
 
