@@ -1,7 +1,7 @@
 ---
 title: "The Technical Debt Feedback Loop"
 description: "Explore the technical debt doom loop and three leverage-point interventions that break it."
-image: /sims/tech-debt-feedback-loop/tech-debt-feedback-loop.png
+image: sims/tech-debt-feedback-loop/tech-debt-feedback-loop.png
 og:image: /sims/tech-debt-feedback-loop/tech-debt-feedback-loop.png
 twitter:image: /sims/tech-debt-feedback-loop/tech-debt-feedback-loop.png
 social:

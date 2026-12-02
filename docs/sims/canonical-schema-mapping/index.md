@@ -1,7 +1,7 @@
 ---
 title: "Mapping Two Schemas to a Canonical Schema"
 description: "Match differently-named fields from two source systems to a canonical schema and read each transformation rule."
-image: /sims/canonical-schema-mapping/canonical-schema-mapping.png
+image: sims/canonical-schema-mapping/canonical-schema-mapping.png
 og:image: /sims/canonical-schema-mapping/canonical-schema-mapping.png
 twitter:image: /sims/canonical-schema-mapping/canonical-schema-mapping.png
 social:

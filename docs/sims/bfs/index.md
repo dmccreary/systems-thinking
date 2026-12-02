@@ -1,7 +1,7 @@
 ---
 title: "Breadth-First Search Step-by-Step"
 description: "Advance breadth-first search one ring at a time and predict which vertices it must visit next."
-image: /sims/bfs/bfs.png
+image: sims/bfs/bfs.png
 og:image: /sims/bfs/bfs.png
 twitter:image: /sims/bfs/bfs.png
 social:

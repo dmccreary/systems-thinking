@@ -1,7 +1,7 @@
 ---
 title: "Data Lineage and Stewardship Along a Pipeline"
 description: "Trace a field from CRM to executive report and see which two stages a named data steward is accountable for."
-image: /sims/lineage-stewardship-explorer/lineage-stewardship-explorer.png
+image: sims/lineage-stewardship-explorer/lineage-stewardship-explorer.png
 og:image: /sims/lineage-stewardship-explorer/lineage-stewardship-explorer.png
 twitter:image: /sims/lineage-stewardship-explorer/lineage-stewardship-explorer.png
 social:

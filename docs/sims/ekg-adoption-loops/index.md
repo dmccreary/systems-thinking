@@ -1,7 +1,7 @@
 ---
 title: "Three Reinforcing Loops Behind Knowledge Graph Adoption"
 description: "Trace three reinforcing loops behind knowledge graph adoption and see that all three share one structure."
-image: /sims/ekg-adoption-loops/ekg-adoption-loops.png
+image: sims/ekg-adoption-loops/ekg-adoption-loops.png
 og:image: /sims/ekg-adoption-loops/ekg-adoption-loops.png
 twitter:image: /sims/ekg-adoption-loops/ekg-adoption-loops.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Limits to Growth
 description: Causal loop diagram for the limits to growth archetype
-image: /archetypes/limits-to-growth/limits-to-growth.png
+image: archetypes/limits-to-growth/limits-to-growth.png
 og:image: /archetypes/limits-to-growth/limits-to-growth.png
 twitter:image: /archetypes/limits-to-growth/limits-to-growth.png
 social:
@@ -44,7 +44,7 @@ resource management, and why systems can't grow indefinitely.
 
 ## Intensive Agriculture
 
-[Intensive Agriculture](./intensive-agricultuer/index.md)
+[Intensive Agriculture](./intensive-agriculture/index.md)
 
 ## Social Media
 

@@ -1,7 +1,7 @@
 ---
 title: "Reinforcing vs. Balancing Loop Simulator"
 description: "Compare a reinforcing loop's runaway growth curve against a balancing loop's goal-seeking convergence, side by side."
-image: /sims/reinforcing-vs-balancing/reinforcing-vs-balancing.png
+image: sims/reinforcing-vs-balancing/reinforcing-vs-balancing.png
 og:image: /sims/reinforcing-vs-balancing/reinforcing-vs-balancing.png
 twitter:image: /sims/reinforcing-vs-balancing/reinforcing-vs-balancing.png
 social:

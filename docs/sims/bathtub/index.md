@@ -1,7 +1,7 @@
 ---
 title: "Bathtub Stock and Flow Simulator"
 description: "Set inflow and outflow rates independently and predict whether the stock rises, falls, or holds steady."
-image: /sims/bathtub/bathtub.png
+image: sims/bathtub/bathtub.png
 og:image: /sims/bathtub/bathtub.png
 twitter:image: /sims/bathtub/bathtub.png
 social:

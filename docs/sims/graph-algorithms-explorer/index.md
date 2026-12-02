@@ -1,7 +1,7 @@
 ---
 title: "Graph Algorithms Explorer"
 description: "Run community detection and link prediction on an 18-node network and interpret both results."
-image: /sims/graph-algorithms-explorer/graph-algorithms-explorer.png
+image: sims/graph-algorithms-explorer/graph-algorithms-explorer.png
 og:image: /sims/graph-algorithms-explorer/graph-algorithms-explorer.png
 twitter:image: /sims/graph-algorithms-explorer/graph-algorithms-explorer.png
 social:

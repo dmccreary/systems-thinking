@@ -1,7 +1,7 @@
 ---
 title: "Inside a Neural Network Layer"
 description: "Move seven sliders and watch a neural network layer's weighted sum and sigmoid activation recompute live."
-image: /sims/neural-network-layer-explorer/neural-network-layer-explorer.png
+image: sims/neural-network-layer-explorer/neural-network-layer-explorer.png
 og:image: /sims/neural-network-layer-explorer/neural-network-layer-explorer.png
 twitter:image: /sims/neural-network-layer-explorer/neural-network-layer-explorer.png
 social:

@@ -29,7 +29,7 @@ We can see that if the shared pasture has light usage - for example only one far
 We have developed a Micro-Simulation to demonstrate the
 concepts.
 
-[MicroSim of the Tragedy of the Commons](../sims/toc/index.md)
+[MicroSim of the Tragedy of the Commons](../../sims/toc/index.md)
 
 ## References
 

@@ -1,7 +1,7 @@
 ---
 title: "Three Feedback Loops Behind Algorithmic Disparate Impact"
 description: "Trace three high-stakes algorithmic systems and discover all three are the same reinforcing loop."
-image: /sims/algorithmic-disparity-loops/algorithmic-disparity-loops.png
+image: sims/algorithmic-disparity-loops/algorithmic-disparity-loops.png
 og:image: /sims/algorithmic-disparity-loops/algorithmic-disparity-loops.png
 twitter:image: /sims/algorithmic-disparity-loops/algorithmic-disparity-loops.png
 social:

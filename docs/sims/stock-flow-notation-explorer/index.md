@@ -1,7 +1,7 @@
 ---
 title: "Stock and Flow Notation Explorer"
 description: "Click parts of a bathtub-style stock-and-flow diagram to see how each maps onto the causal loop diagram from Chapter 3."
-image: /sims/stock-flow-notation-explorer/stock-flow-notation-explorer.png
+image: sims/stock-flow-notation-explorer/stock-flow-notation-explorer.png
 og:image: /sims/stock-flow-notation-explorer/stock-flow-notation-explorer.png
 twitter:image: /sims/stock-flow-notation-explorer/stock-flow-notation-explorer.png
 social:

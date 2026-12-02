@@ -1,7 +1,7 @@
 ---
 title: "Stakeholder Power-Interest Grid"
 description: "Place stakeholders on a power-interest grid and justify a different engagement strategy for each quadrant."
-image: /sims/stakeholder-power-interest-grid/stakeholder-power-interest-grid.png
+image: sims/stakeholder-power-interest-grid/stakeholder-power-interest-grid.png
 og:image: /sims/stakeholder-power-interest-grid/stakeholder-power-interest-grid.png
 twitter:image: /sims/stakeholder-power-interest-grid/stakeholder-power-interest-grid.png
 social:

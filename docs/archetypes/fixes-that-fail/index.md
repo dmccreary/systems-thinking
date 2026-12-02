@@ -1,7 +1,7 @@
 ---
 title: The Fixes That Fail Archetype
 description: A positive intent can often lead to negative outcomes when stakeholders don't understand systems.
-image: /archetypes/fixes-that-fail/fixes-that-fail.png
+image: archetypes/fixes-that-fail/fixes-that-fail.png
 og:image: /archetypes/fixes-that-fail/fixes-that-fail.png
 twitter:image: /archetypes/fixes-that-fail/fixes-that-fail.png
 social:
@@ -41,7 +41,7 @@ Here is a summary of our examples of the Fixes that Fail archetype:
 1. [Grade Inflation](./grade-inflation/index.md)
 2. [Banning Books](./banning-books/index.md)
 2. [Cutting STEM](./cutting-stem/index.md)
-3. [AI Training](./edu-ai-training/index.md)
+3. [AI Training](./cutting-ai-training/index.md)
 4. [Banning AI](./banning-ai/index.md)
 
 ## General Business Examples
@@ -51,7 +51,7 @@ Here is a summary of our examples of the Fixes that Fail archetype:
 
 ## Healthcare Examples
 
-[Painkillers](./painkillers.md)
+[Painkillers](./painkillers/index.md)
 
 ## Government Examples
 

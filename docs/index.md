@@ -1,7 +1,9 @@
 ---
 title: Systems Thinking in the Age of AI
 description: A website dedicated to learning and teaching Systems Thinking in the age of AI
-image: /img/cover.png
+image: img/cover.png
+social:
+  cards: false
 hide:
   - toc     # Hide the table of contents---
 ---

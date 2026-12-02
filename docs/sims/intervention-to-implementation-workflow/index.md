@@ -1,7 +1,7 @@
 ---
 title: "From Intervention Point to Implementation"
 description: "Sequence five design steps from choosing an intervention point to closing the feedback loop, with a hospital-scheduling example at each step."
-image: /sims/intervention-to-implementation-workflow/intervention-to-implementation-workflow.png
+image: sims/intervention-to-implementation-workflow/intervention-to-implementation-workflow.png
 og:image: /sims/intervention-to-implementation-workflow/intervention-to-implementation-workflow.png
 twitter:image: /sims/intervention-to-implementation-workflow/intervention-to-implementation-workflow.png
 social:

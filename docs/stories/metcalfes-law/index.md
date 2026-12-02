@@ -1,7 +1,7 @@
 ---
 title: Metcalfe's Law - What is the value of a network?
 description: A graphic novel about how Bob Metcalfe observed how the value of network grows with every connection.
-image: /stories/metcalfes-law/cover.jpg
+image: stories/metcalfes-law/cover.jpg
 og:image: /stories/metcalfes-law/cover.jpg
 twitter:image: /stories/metcalfes-law/cover.jpg
 social:

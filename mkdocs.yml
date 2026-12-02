@@ -139,18 +139,25 @@ nav:
     
     - Success to the Successful:
       - Introduction:        archetypes/success-to-the-successful/index.md
-      - AI Flywheel:         archetypes/success-to-the-successful/ai-flywheel/index.md
-      - Educational Funding: 
+      # "AI Flywheel" nav entry removed: no page was ever written at
+      # archetypes/success-to-the-successful/ai-flywheel/ (pre-existing gap,
+      # not a Zensical issue). The AI Flywheel archetype itself is covered
+      # under Technology Archetypes -> The AI Flywheel.
+      - Educational Funding:
         - Introduction:      archetypes/success-to-the-successful/educational-funding/index.md
         - CLD Test Results:  archetypes/success-to-the-successful/educational-funding/cld-test-results.md
       - Healthcare Access:   archetypes/success-to-the-successful/healthcare-access/index.md
       - Research Funding:    archetypes/success-to-the-successful/research-funding/index.md
       - Social Media:        archetypes/success-to-the-successful/social-media/index.md
       #      - archetypes/success-to-the-successful/social-media/test-results.md
-      - Sports Development:  archetypes/success-to-the-successful/sports-development/index.md
+      # "Sports Development" nav entry removed: the directory only holds a
+      # CLD JSON file (sports-developmnet-cld.json), no index.md was ever
+      # written (pre-existing gap, not a Zensical issue).
       - Technology Platform: archetypes/success-to-the-successful/technology-platform/index.md
       - Venture Capital:     archetypes/success-to-the-successful/venture-capital/index.md
-      - Wealth Inequality:   archetypes/success-to-the-successful/wealth-inequality/index.md
+      # "Wealth Inequality" nav entry removed: the directory only holds a
+      # CLD JSON file (wealth-inequality-cld.json), no index.md was ever
+      # written (pre-existing gap, not a Zensical issue).
       - Open Source Software: archetypes/success-to-the-successful/open-source-software/index.md
              
       # - College Rankings: archetypes/success-to-the-successful/college-rankings.md
@@ -192,8 +199,8 @@ nav:
     - Technology Archetypes:
       - Introduction: archetypes/tech/index.md
       - The AI Flywheel: archetypes/tech/ai-flywheel/index.md
-      - Communication Standards: archetypes/tech/communication-standards.md
-      - Search and Reuse: archetypes/tech/search-and-reuse.md
+      - Communication Standards: archetypes/tech/communication-standards/index.md
+      - Search and Reuse: archetypes/tech/search-an-reuse/index.md
   
   - MicroSims:
     - List of MicroSims: sims/index.md
@@ -332,6 +339,9 @@ theme:
     accent: 'orange'
   custom_dir: 'theme'
   include_sidebar: true
+  # Tells Zensical to render the Material-for-MkDocs look; mkdocs-material
+  # itself ignores this key (harmless under the old builder).
+  variant: classic
 markdown_extensions:
   - meta
   - admonition
@@ -362,10 +372,35 @@ plugins:
   - social
 
 exclude_docs: |
-  docs/learning-graph/mascot-test.md
+  # Fixed a pre-existing path bug: exclude_docs patterns are relative to
+  # docs_dir, so the old "docs/learning-graph/mascot-test.md" entry never
+  # matched anything -- this scratch page was being built and published on
+  # every release regardless of the author's intent, under plain MkDocs too.
+  learning-graph/mascot-test.md
+  **/image-prompt*.md
+  **/image-prompts*.md
+  **/cover-prompt.md
+  **/cover-image-prompt.md
+  **/TODO.md
+  **/TODO.txt
+  # chapters-draft/ch-13-emergence.md and chapters-draft/ch-13-emergence/index.md
+  # both resolve to the same output path ("multiple owners" under Zensical,
+  # silently clobbered under MkDocs with no warning). The directory version
+  # is a 1-line stub; the flat file has the real draft content, so the stub
+  # is excluded here rather than deleted.
+  chapters-draft/ch-13-emergence/index.md
+  # Author-only generator scaffold, not nav-linked and not reader content;
+  # its internal links point at files that were never created for this book.
+  learning-graph/index-template.md
 
+# This book is built and deployed with Zensical (see AGENTS.md). The one
+# sanctioned hook left is a MkDocs-only guard that warns on `mkdocs serve`
+# (Zensical never loads `hooks:` at all, so it stays silent on both
+# `zensical build` and `mkdocs build --strict`). The old social-preview
+# hook (plugins/social_override.py) has been replaced by the
+# theme/main.html override below, which works on both builders.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 copyright: Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
 extra:
@@ -373,9 +408,9 @@ extra:
   textbook_name: Systems Thinking in the Age of AI
   textbook_version: "1.0"
   generator: false
-
-# Google Analytics
-analytics:
-  provider: google
-  # https://analytics.google.com/analytics/web/#/a1420179p349994530/admin/streams/table/4433129821
-  property: G-ZQMDCX1BVL
+  # Google Analytics (must live under `extra:`, not top-level, or GA4
+  # tracking is silently inert on both builders)
+  analytics:
+    provider: google
+    # https://analytics.google.com/analytics/web/#/a1420179p349994530/admin/streams/table/4433129821
+    property: G-ZQMDCX1BVL

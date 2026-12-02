@@ -1,7 +1,7 @@
 ---
 title: "Subsystem Nesting Explorer"
 description: "Open each of a car's four subsystems to see that every subsystem is a complete system in its own right."
-image: /sims/subsystem-nesting-explorer/subsystem-nesting-explorer.png
+image: sims/subsystem-nesting-explorer/subsystem-nesting-explorer.png
 og:image: /sims/subsystem-nesting-explorer/subsystem-nesting-explorer.png
 twitter:image: /sims/subsystem-nesting-explorer/subsystem-nesting-explorer.png
 social:

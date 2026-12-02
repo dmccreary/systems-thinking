@@ -1,7 +1,7 @@
 ---
 title: "Growth Rate Comparison"
 description: "Zoom the x-axis out and watch logarithmic, linear and exponential curves that looked similar separate dramatically."
-image: /sims/growth-rates/growth-rates.png
+image: sims/growth-rates/growth-rates.png
 og:image: /sims/growth-rates/growth-rates.png
 twitter:image: /sims/growth-rates/growth-rates.png
 social:

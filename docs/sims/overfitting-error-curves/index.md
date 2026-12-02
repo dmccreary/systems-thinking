@@ -1,7 +1,7 @@
 ---
 title: "Training vs. Validation Error -- Spotting the Overfitting Point"
 description: "Slide through 50 training epochs and find the exact point where validation error turns upward."
-image: /sims/overfitting-error-curves/overfitting-error-curves.png
+image: sims/overfitting-error-curves/overfitting-error-curves.png
 og:image: /sims/overfitting-error-curves/overfitting-error-curves.png
 twitter:image: /sims/overfitting-error-curves/overfitting-error-curves.png
 social:

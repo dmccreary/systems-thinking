@@ -1,7 +1,7 @@
 ---
 title: AI Flywheel
 description: Causal loop diagram for the AI flywheel
-image: /archetypes/ai-flywheel/ai-flywheel.png
+image: archetypes/ai-flywheel/ai-flywheel.png
 og:image: /archetypes/ai-flywheel/ai-flywheel.png
 twitter:image: /archetypes/ai-flywheel/ai-flywheel.png
 social:

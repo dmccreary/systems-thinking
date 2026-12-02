@@ -2,8 +2,8 @@
 
 [AI Flywheel](ai-flywheel/index.md)
 
-[](ai-improvements/index.md)
+[AI Improvement](ai-improvement/index.md)
 
-[Search and Reuse](search-and-reuse/index.md)
+[Search and Reuse](search-an-reuse/index.md)
 
 [Communication Standards](communication-standards/index.md)

@@ -1,7 +1,7 @@
 ---
 title: "The Book's Concept Clusters, Connected"
 description: "Walk the book's ten concept clusters around a circle and see how each one builds on the last."
-image: /sims/book-concept-cluster-map/book-concept-cluster-map.png
+image: sims/book-concept-cluster-map/book-concept-cluster-map.png
 og:image: /sims/book-concept-cluster-map/book-concept-cluster-map.png
 twitter:image: /sims/book-concept-cluster-map/book-concept-cluster-map.png
 social:

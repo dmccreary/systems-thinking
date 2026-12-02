@@ -1,7 +1,7 @@
 ---
 title: "Point-to-Point vs. Hub Integration Cost"
 description: "Move one slider and watch point-to-point connections grow as N(N-1)/2 while hub connections grow as N."
-image: /sims/integration-cost-explorer/integration-cost-explorer.png
+image: sims/integration-cost-explorer/integration-cost-explorer.png
 og:image: /sims/integration-cost-explorer/integration-cost-explorer.png
 twitter:image: /sims/integration-cost-explorer/integration-cost-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Drifting Goals Archetypes
 description: How Good Intentions Can Lead to Lowered Standards
-image: /archetypes/drifting-goals/drifting-goals.png
+image: archetypes/drifting-goals/drifting-goals.png
 og:image: /archetypes/drifting-goals/drifting-goals.png
 twitter:image: /archetypes/drifting-goals/drifting-goals.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Logistic Map Bifurcation Explorer"
 description: "Drag one parameter through the logistic map's route to chaos and watch two near-identical trajectories separate."
-image: /sims/logistic-map-bifurcation-explorer/logistic-map-bifurcation-explorer.png
+image: sims/logistic-map-bifurcation-explorer/logistic-map-bifurcation-explorer.png
 og:image: /sims/logistic-map-bifurcation-explorer/logistic-map-bifurcation-explorer.png
 twitter:image: /sims/logistic-map-bifurcation-explorer/logistic-map-bifurcation-explorer.png
 social:

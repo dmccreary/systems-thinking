@@ -1,8 +1,10 @@
 ---
 title: "Causal Loop Diagram Viewer"
 description: "A reusable viewer that renders causal loop diagrams from JSON files, with optional menus for loading example CLDs such as the bank balance loop."
-image: /sims/cld-viewer/cld-viewer.png
+image: sims/cld-viewer/cld-viewer.png
 og:image: /sims/cld-viewer/cld-viewer.png
+social:
+  cards: false
 ---
 
 # Causal Loop Diagram Viewer

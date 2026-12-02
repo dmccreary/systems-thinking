@@ -1,7 +1,7 @@
 ---
 title: "Emergence Simulator (Flocking)"
 description: "Watch coordinated flock-level movement appear from agents that each follow only local rules, with no central controller."
-image: /sims/emergence-simulator/emergence-simulator.png
+image: sims/emergence-simulator/emergence-simulator.png
 og:image: /sims/emergence-simulator/emergence-simulator.png
 twitter:image: /sims/emergence-simulator/emergence-simulator.png
 social:

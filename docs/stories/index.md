@@ -1,5 +1,3 @@
----
----
 # Systems Thinking Stories
 
 ## Tragedy of the Commons

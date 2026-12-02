@@ -1,7 +1,7 @@
 ---
 title: "Multi-Hop Query Performance, RDBMS vs Graph Database"
 description: "Compare RDBMS join time against graph traversal time from one to five hops, on a log or a linear axis."
-image: /sims/multi-hop-performance/multi-hop-performance.png
+image: sims/multi-hop-performance/multi-hop-performance.png
 og:image: /sims/multi-hop-performance/multi-hop-performance.png
 twitter:image: /sims/multi-hop-performance/multi-hop-performance.png
 social:

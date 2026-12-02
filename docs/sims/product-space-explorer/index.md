@@ -1,7 +1,7 @@
 ---
 title: "Product Space Explorer"
 description: "Pick a starting export basket and see how many products relatedness puts within one step's reach."
-image: /sims/product-space-explorer/product-space-explorer.png
+image: sims/product-space-explorer/product-space-explorer.png
 og:image: /sims/product-space-explorer/product-space-explorer.png
 twitter:image: /sims/product-space-explorer/product-space-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: The Fish Tank Adventure - A Story About Balance
 description: A graphic novel story for grade school students about how a fish tank needs balance for the fish to be happy.
-image: /stories/fish-tank/cover.jpg
+image: stories/fish-tank/cover.jpg
 og:image: /stories/fish-tank/cover.jpg
 twitter:image: /stories/fish-tank/cover.jpg
 social:

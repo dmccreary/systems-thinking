@@ -1,7 +1,7 @@
 ---
 title: "Cause-and-Effect Chain"
 description: "Trace a printer that jams every afternoon back through four intermediate causes to its root cause."
-image: /sims/cause-effect-chain/cause-effect-chain.png
+image: sims/cause-effect-chain/cause-effect-chain.png
 og:image: /sims/cause-effect-chain/cause-effect-chain.png
 twitter:image: /sims/cause-effect-chain/cause-effect-chain.png
 social:

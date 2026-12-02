@@ -1,8 +1,10 @@
 ---
 title: "MicroSim Growth Network Effect"
 description: "A reinforcing feedback system showing how MicroSims, Intelligent Textbooks, and Teacher Awareness create a virtuous cycle of growth through network effects."
-image: /sims/microsim-growth/microsim-growth.png
+image: sims/microsim-growth/microsim-growth.png
 og:image: /sims/microsim-growth/microsim-growth.png
+social:
+  cards: false
 ---
 
 # MicroSim Growth Network Effect
@@ -81,6 +83,6 @@ After studying this causal loop diagram, learners should be able to:
 
 ## Related Topics
 
-- [Systems Thinking Fundamentals](../../intro/01-what-is-systems-thinking.md)
+- [Systems Thinking Fundamentals](../../chapters/01-foundations-of-systems-thinking/index.md)
 - [Causal Loop Diagram Viewer](../cld-viewer/index.md)
 - [Archetypes Overview](../../archetypes/index.md)

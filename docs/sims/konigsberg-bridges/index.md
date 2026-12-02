@@ -1,7 +1,7 @@
 ---
 title: "The Seven Bridges of Konigsberg"
 description: "Compute each landmass's degree and apply Euler's odd-degree rule to see why the famous walk is impossible."
-image: /sims/konigsberg-bridges/konigsberg-bridges.png
+image: sims/konigsberg-bridges/konigsberg-bridges.png
 og:image: /sims/konigsberg-bridges/konigsberg-bridges.png
 twitter:image: /sims/konigsberg-bridges/konigsberg-bridges.png
 social:

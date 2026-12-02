@@ -1,7 +1,7 @@
 ---
 title: "The Generic Software Capability Maturity Model"
 description: "Hover the five ascending maturity levels to place an organizational behavior at the right step."
-image: /sims/cmm-template/cmm-template.png
+image: sims/cmm-template/cmm-template.png
 og:image: /sims/cmm-template/cmm-template.png
 twitter:image: /sims/cmm-template/cmm-template.png
 social:

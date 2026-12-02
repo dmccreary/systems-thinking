@@ -1,7 +1,7 @@
 ---
 title: "Entity-Attribute-Relationship Explorer"
 description: "Classify every piece of a small knowledge representation as an entity, an attribute, or a relationship - including the attribute that belongs to the edge."
-image: /sims/entity-attribute-relationship-explorer/entity-attribute-relationship-explorer.png
+image: sims/entity-attribute-relationship-explorer/entity-attribute-relationship-explorer.png
 og:image: /sims/entity-attribute-relationship-explorer/entity-attribute-relationship-explorer.png
 twitter:image: /sims/entity-attribute-relationship-explorer/entity-attribute-relationship-explorer.png
 social:

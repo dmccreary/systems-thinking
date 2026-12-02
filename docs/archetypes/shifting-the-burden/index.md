@@ -9,13 +9,13 @@ The "Shifting the Burden" archetype occurs when organizations or individuals rel
 
 A company expands its IT help desk to handle employee technology problems, providing immediate relief but preventing employees from developing basic computer skills. Over time, ticket volume continues growing as employees become increasingly dependent on IT support, while the organization loses the ability to build tech literacy through training programs. The quick fix becomes a costly addiction that makes the original problem worse.
 
-[Read the IT Help Desk Overload example](./it-helpdesk/index.md.md)
+[Read the IT Help Desk Overload example](./it-helpdesk/index.md)
 
 ## Getting Homework Help Instead of Learning
 
 High school students rely on friends, family, or online resources to complete challenging assignments, getting immediate relief from academic stress but never developing independent problem-solving skills. When tests arrive requiring solo performance, students discover they don't actually understand the material they've been "doing" all semester. The pattern prevents the development of study skills and academic confidence needed for long-term success.
 
-[Read the Getting Homework Help example](./homework-help/index.md.md)
+[Read the Getting Homework Help example](./homework-help/index.md)
 
 ## Cramming vs. Consistent Study Habits
 
@@ -27,13 +27,13 @@ College students use intense last-minute cramming sessions to pass exams, provid
 
 Students use generative AI to complete assignments quickly and with high quality, providing immediate relief from academic struggle and producing better work than they could create independently. However, this prevents the development of critical thinking, problem-solving, and original reasoning skills that AI cannot provide. When authentic assessment occurs—tests, presentations, or discussions—students discover they lack the fundamental capabilities hidden by AI assistance.
 
-[Read the AI Homework Dependency example](./ai-homework/index.md.md)
+[Read the AI Homework Dependency example](./ai-homework/index.md)
 
 ## Pain Medication vs. Comprehensive Pain Management
 
 Healthcare systems prescribe pain medication as the primary treatment for chronic conditions, providing immediate symptom relief that allows patients to function quickly. However, this approach prevents investment in comprehensive pain management including physical therapy, lifestyle changes, and addressing root causes. Over time, tolerance develops, side effects accumulate, and underlying conditions worsen, creating dependency while natural pain management capabilities deteriorate.
 
-[Read the Pain Medication vs. Comprehensive Pain Management example](./pain-management.md)
+[Read the Pain Medication vs. Comprehensive Pain Management example](./pain-management/index.md)
 
 ## Emergency Response vs. Prevention Investment
 
@@ -45,7 +45,7 @@ Governments expand emergency response capacity to address recurring crises like 
 
 Homeless and uninsured individuals rely on emergency departments for basic healthcare needs, receiving immediate treatment that hospitals are legally required to provide. However, this prevents investment in primary care, behavioral health, and social services that would address underlying health conditions and social determinants. Emergency visits continue increasing while comprehensive care capacity deteriorates, creating spiraling costs and worse health outcomes for vulnerable populations.
 
-[Read the Emergency Room Overuse example](./er-overuse/index.md)
+[Read the Emergency Room Overuse example](./er-overuse.md/index.md)
 
 ## Understanding the Pattern
 

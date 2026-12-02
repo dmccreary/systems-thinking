@@ -1,7 +1,7 @@
 ---
 title: "Learning Curve vs. Experience Curve"
 description: "Compare the learning curve against the experience curve on a log-scaled production axis and see why one falls faster."
-image: /sims/learning-experience-curve-chart/learning-experience-curve-chart.png
+image: sims/learning-experience-curve-chart/learning-experience-curve-chart.png
 og:image: /sims/learning-experience-curve-chart/learning-experience-curve-chart.png
 twitter:image: /sims/learning-experience-curve-chart/learning-experience-curve-chart.png
 social:

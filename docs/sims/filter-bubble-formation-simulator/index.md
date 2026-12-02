@@ -1,7 +1,7 @@
 ---
 title: "Filter Bubble Formation Simulator"
 description: "Click the content you would actually open and watch topic diversity collapse over a handful of rounds."
-image: /sims/filter-bubble-formation-simulator/filter-bubble-formation-simulator.png
+image: sims/filter-bubble-formation-simulator/filter-bubble-formation-simulator.png
 og:image: /sims/filter-bubble-formation-simulator/filter-bubble-formation-simulator.png
 twitter:image: /sims/filter-bubble-formation-simulator/filter-bubble-formation-simulator.png
 social:

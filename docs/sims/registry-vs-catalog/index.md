@@ -1,7 +1,7 @@
 ---
 title: "Metadata Registry vs. Catalog"
 description: "Compare a governed metadata registry against a discovery catalog, and follow the dashed link that keeps a found field traceable to its definition."
-image: /sims/registry-vs-catalog/registry-vs-catalog.png
+image: sims/registry-vs-catalog/registry-vs-catalog.png
 og:image: /sims/registry-vs-catalog/registry-vs-catalog.png
 twitter:image: /sims/registry-vs-catalog/registry-vs-catalog.png
 social:

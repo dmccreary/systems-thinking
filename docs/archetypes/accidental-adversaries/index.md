@@ -1,7 +1,7 @@
 ---
 title: Accidental Advisories
 description: How initial cooperation can lead to organizations undermining each other.
-image: /archetypes/name/name.png
+image: archetypes/name/name.png
 og:image: /archetypes/name.png
 twitter:image: /archetypes/name.png
 social:

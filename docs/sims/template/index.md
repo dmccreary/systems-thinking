@@ -1,7 +1,7 @@
 ---
 title: The Tragedy of the Commons
 description: A graphic novel about Tragedy of the Commons.
-image: /sims/moores-law/cover.jpg
+image: sims/moores-law/cover.jpg
 og:image: /sims/moores-law/cover.jpg
 twitter:image: /sims/moores-law/cover.jpg
 hide:

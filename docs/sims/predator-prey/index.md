@@ -1,7 +1,7 @@
 ---
 title: "Predator-Prey Population Dynamics"
 description: "Watch predator and prey populations oscillate out of phase in an animated Lotka-Volterra meadow."
-image: /sims/predator-prey/predator-prey.png
+image: sims/predator-prey/predator-prey.png
 og:image: /sims/predator-prey/predator-prey.png
 twitter:image: /sims/predator-prey/predator-prey.png
 social:

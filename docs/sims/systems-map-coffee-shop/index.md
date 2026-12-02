@@ -1,7 +1,7 @@
 ---
 title: "Systems Map Example — Coffee Shop"
 description: "Explore a coffee shop as a systems map, with money, goods and information flows drawn in three distinct line styles."
-image: /sims/systems-map-coffee-shop/systems-map-coffee-shop.png
+image: sims/systems-map-coffee-shop/systems-map-coffee-shop.png
 og:image: /sims/systems-map-coffee-shop/systems-map-coffee-shop.png
 twitter:image: /sims/systems-map-coffee-shop/systems-map-coffee-shop.png
 social:

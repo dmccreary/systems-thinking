@@ -2,7 +2,7 @@
 
 <iframe src="../sims/cmm-for-systems-thinking/main.html" height="500px" scrolling="no"></iframe>
 
-[CMM in depth](./capabily-maturity-model.md)
+[CMM in depth](./capability-maturity-model.md)
 
 [Microstrategies](microstrategies.md)
 

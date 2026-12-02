@@ -1,7 +1,7 @@
 ---
 title: "Logistic Growth S-Curve Explorer"
 description: "Add response delay to logistic growth and watch a smooth S-curve turn into overshoot, then into collapse."
-image: /sims/logistic-growth-explorer/logistic-growth-explorer.png
+image: sims/logistic-growth-explorer/logistic-growth-explorer.png
 og:image: /sims/logistic-growth-explorer/logistic-growth-explorer.png
 twitter:image: /sims/logistic-growth-explorer/logistic-growth-explorer.png
 social:

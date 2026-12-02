@@ -1,7 +1,7 @@
 ---
 title: "Vertical vs Scale-Out Graph Architecture"
 description: "Toggle between one large graph server and a three-shard cluster, and see why a cross-shard edge costs so much more."
-image: /sims/graph-scale-out-architecture/graph-scale-out-architecture.png
+image: sims/graph-scale-out-architecture/graph-scale-out-architecture.png
 og:image: /sims/graph-scale-out-architecture/graph-scale-out-architecture.png
 twitter:image: /sims/graph-scale-out-architecture/graph-scale-out-architecture.png
 social:

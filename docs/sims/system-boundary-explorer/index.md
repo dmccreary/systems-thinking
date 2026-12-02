@@ -1,7 +1,7 @@
 ---
 title: "System Boundary Explorer"
 description: "Drag a boundary around a household heating system and watch what counts as input, output, or environment change."
-image: /sims/system-boundary-explorer/system-boundary-explorer.png
+image: sims/system-boundary-explorer/system-boundary-explorer.png
 og:image: /sims/system-boundary-explorer/system-boundary-explorer.png
 twitter:image: /sims/system-boundary-explorer/system-boundary-explorer.png
 social:

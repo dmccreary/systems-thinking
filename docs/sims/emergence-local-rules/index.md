@@ -1,7 +1,7 @@
 ---
 title: "Emergence From Local Rules"
 description: "Weight three local steering rules and predict the flock-level pattern that no individual agent computes."
-image: /sims/emergence-local-rules/emergence-local-rules.png
+image: sims/emergence-local-rules/emergence-local-rules.png
 og:image: /sims/emergence-local-rules/emergence-local-rules.png
 twitter:image: /sims/emergence-local-rules/emergence-local-rules.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Moore's Law Timeline"
 description: "An infographic with hovers showing the progress of Moore's Law in both linear and log scales."
-image: /sims/moores-law/moores-law.png
+image: sims/moores-law/moores-law.png
 og:image: /sims/moores-law/moores-law.png
 twitter:image: /sims/moores-law/moores-law.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Data Ingestion Pipeline -- From Lake to Warehouse to Mart"
 description: "Sequence a data lake, ETL, warehouse and marts, and look inside the warehouse's star schema."
-image: /sims/data-warehouse-pipeline/data-warehouse-pipeline.png
+image: sims/data-warehouse-pipeline/data-warehouse-pipeline.png
 og:image: /sims/data-warehouse-pipeline/data-warehouse-pipeline.png
 twitter:image: /sims/data-warehouse-pipeline/data-warehouse-pipeline.png
 social:

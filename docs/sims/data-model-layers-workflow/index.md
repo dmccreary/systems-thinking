@@ -1,7 +1,7 @@
 ---
 title: "Conceptual, Logical, and Physical Data Models"
 description: "Trace one retailer relationship through conceptual, logical and physical models and see what each layer adds."
-image: /sims/data-model-layers-workflow/data-model-layers-workflow.png
+image: sims/data-model-layers-workflow/data-model-layers-workflow.png
 og:image: /sims/data-model-layers-workflow/data-model-layers-workflow.png
 twitter:image: /sims/data-model-layers-workflow/data-model-layers-workflow.png
 social:

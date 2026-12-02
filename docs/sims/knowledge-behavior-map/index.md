@@ -1,7 +1,7 @@
 ---
 title: "How Embodied Knowledge Moves, Fades, and Leaks"
 description: "Classify four ways knowledge moves, fades or leaks, and separate intentional transfer from unintentional spillover."
-image: /sims/knowledge-behavior-map/knowledge-behavior-map.png
+image: sims/knowledge-behavior-map/knowledge-behavior-map.png
 og:image: /sims/knowledge-behavior-map/knowledge-behavior-map.png
 twitter:image: /sims/knowledge-behavior-map/knowledge-behavior-map.png
 social:

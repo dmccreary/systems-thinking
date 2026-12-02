@@ -1,8 +1,10 @@
 ---
 title: "List of MicroSims for Systems Thinking in the Age of AI"
 description: "A list of all the MicroSims used in the Systems Thinking in the Age of AI course"
-image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
 og:image: /sims/index-screen-image.png
+social:
+  cards: false
 hide:
     toc
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Fishbone Diagram — Cart Abandonment"
 description: "Drag ten candidate causes of cart abandonment onto the People, Process, Technology or Cost bone they belong to."
-image: /sims/fishbone-cart-abandonment/fishbone-cart-abandonment.png
+image: sims/fishbone-cart-abandonment/fishbone-cart-abandonment.png
 og:image: /sims/fishbone-cart-abandonment/fishbone-cart-abandonment.png
 twitter:image: /sims/fishbone-cart-abandonment/fishbone-cart-abandonment.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Escalation Systems Thinking Archetype
 description: Escalation Systems Thinking Archetype with causal loop diagram for 
-image: /archetypes/escalation/escalation.png
+image: archetypes/escalation/escalation.png
 og:image: /archetypes/escalation/escalations.png
 twitter:image: /archetypes/escalation/escalations.png
 social:

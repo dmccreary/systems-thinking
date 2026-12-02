@@ -1,7 +1,7 @@
 ---
 title: "Loop Polarity Counter"
 description: "Click each link of a four-node causal loop to reveal its polarity, then let the running tally decide whether the loop is reinforcing or balancing."
-image: /sims/loop-polarity-counter/loop-polarity-counter.png
+image: sims/loop-polarity-counter/loop-polarity-counter.png
 og:image: /sims/loop-polarity-counter/loop-polarity-counter.png
 twitter:image: /sims/loop-polarity-counter/loop-polarity-counter.png
 social:

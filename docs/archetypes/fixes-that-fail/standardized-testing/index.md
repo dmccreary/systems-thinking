@@ -1,7 +1,7 @@
 ---
 title: Standardized Testing in Education
 description: description
-image: /archetypes/name/name.png
+image: archetypes/name/name.png
 og:image: /archetypes/name.png
 twitter:image: /archetypes/name.png
 social:

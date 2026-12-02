@@ -1,7 +1,7 @@
 ---
 title: "Tragedy of the Commons Agent-Based Simulation"
 description: "Add cows to a shared pasture and find the herd size at which the grass stops recovering between grazing cycles."
-image: /sims/toc/toc.png
+image: sims/toc/toc.png
 og:image: /sims/toc/toc.png
 twitter:image: /sims/toc/toc.png
 social:

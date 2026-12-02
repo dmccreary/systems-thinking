@@ -1,8 +1,10 @@
 ---
 title: "Intelligent Agent Causal Loop Diagrams"
 description: "Several versions of a vis.js causal loop diagram showing how AI, software developers, software agents, agentic IDEs, and MCP reinforce each other to accelerate AI capabilities."
-image: /sims/agent-cld/agent-cld.png
+image: sims/agent-cld/agent-cld.png
 og:image: /sims/agent-cld/agent-cld.png
+social:
+  cards: false
 ---
 
 # Intelligent Agent Causal Loop Diagrams

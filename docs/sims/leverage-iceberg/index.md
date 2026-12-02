@@ -28,7 +28,7 @@ The deeper you go:
 ### How to Use
 
 1. **Hover** over any layer of the iceberg to see detailed information about that leverage point
-2. **Click** any layer to navigate to its full explanation in [Chapter 6: Looking for Leverage](../../chapters/06-looking-for-leverage/index.md)
+2. **Click** any layer to navigate to its full explanation in [Chapter 13: Leverage Points — The Iceberg Model to Structural Change](../../chapters/13-leverage-points-iceberg-model-to-structural-change/index.md)
 3. Notice how the iceberg **widens** as you go deeper—representing the expanding scope of impact
 
 ### The Four Zones
@@ -46,7 +46,7 @@ You can include this visualization on your website using the following iframe:
 
 ```html
 <iframe
-  src="https://dmccreary.github.io/ethics-course/sims/leverage-iceberg/main.html"
+  src="https://dmccreary.github.io/systems-thinking/sims/leverage-iceberg/main.html"
   height="660"
   width="100%"
   scrolling="no"
@@ -73,8 +73,8 @@ By interacting with this visualization, students will:
 
 ### Related Concepts
 
-- [Donella Meadows' 12 Leverage Points](../../chapters/06-looking-for-leverage/index.md#donella-meadows-12-leverage-points-your-field-guide)
-- [Systemic Drivers of Harm](../../chapters/06-looking-for-leverage/index.md#systemic-drivers-of-harm-beyond-individual-industries)
+- [Donella Meadows' 12 Leverage Points](../../chapters/13-leverage-points-iceberg-model-to-structural-change/index.md)
+- Systemic Drivers of Harm
 - Systems Archetypes
 - Feedback Loops
 - Paradigm Shifts

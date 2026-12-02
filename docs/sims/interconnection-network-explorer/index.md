@@ -1,7 +1,7 @@
 ---
 title: "Interconnection Network Explorer"
 description: "Click any node in a six-stage supply chain to trace which parts a disruption there would reach, directly and indirectly."
-image: /sims/interconnection-network-explorer/interconnection-network-explorer.png
+image: sims/interconnection-network-explorer/interconnection-network-explorer.png
 og:image: /sims/interconnection-network-explorer/interconnection-network-explorer.png
 twitter:image: /sims/interconnection-network-explorer/interconnection-network-explorer.png
 social:

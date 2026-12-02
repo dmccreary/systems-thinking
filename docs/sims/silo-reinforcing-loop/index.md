@@ -1,7 +1,7 @@
 ---
 title: "The Organizational Silo Reinforcing Loop"
 description: "Trace the five-stage loop that keeps an organizational silo intact, and find the one link an intervention can actually cut."
-image: /sims/silo-reinforcing-loop/silo-reinforcing-loop.png
+image: sims/silo-reinforcing-loop/silo-reinforcing-loop.png
 og:image: /sims/silo-reinforcing-loop/silo-reinforcing-loop.png
 twitter:image: /sims/silo-reinforcing-loop/silo-reinforcing-loop.png
 social:
